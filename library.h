@@ -1,0 +1,6 @@
+#ifndef PROJECTALSDS1_LIBRARY_H
+#define PROJECTALSDS1_LIBRARY_H
+
+void hello(void);
+
+#endif // PROJECTALSDS1_LIBRARY_H
